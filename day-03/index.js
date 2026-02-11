@@ -9,13 +9,12 @@
 // }
 // filestatus("./day_02")
 
-import { filestatus } from "./services";
-
-const usefilestatus = async (path) => {
-    const stats = await filestatus(path);
-    console.log(`file size: ${stats.size}`);
-};
-
-usefilestatus("../day_02");
-
+import { fileStatus } from "./sevices.js";
+const useFileStats = async(path)=>{
+   const stats = await fileStatus(path);
+   console.log(stats.size); 
+   console.log(stats.isFile());
+   console.log(stats.isDirectory());
+}
+useFileStats("./sevices.js")
 // console.log(filestatus("../day-02"));
